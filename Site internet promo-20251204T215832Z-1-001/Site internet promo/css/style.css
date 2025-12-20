@@ -1,0 +1,53 @@
+
+
+@import url(https://fonts.google.com/specimen/Abril+Fatface?query=abril&sidebar.open&selection.family=Abril+Fatface);
+
+* {
+    font-family: "Monserrat";
+}
+
+body{
+    margin: 0 auto;
+}
+
+header.header {
+    display: flex;
+    align-items: center;
+}
+
+section.top-page {
+    background: url("../images/image1.png");
+    padding: 25px;
+}
+
+nav.nav {
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+
+}
+nav.nav li{
+    color: rgb(255, 230, 0);
+}
+
+nav.nav catalogue{
+    color: rgb(255, 238, 0);
+    
+}
+
+
+
+.catalogue {
+    background-image: url(image3.png);
+}
+
+.logements {
+    display: grid;
+    min-height: 150vh;
+}
+
+
+img {
+    width: 2000px;
+
+}
